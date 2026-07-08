@@ -87,11 +87,4 @@ Both were run and passed before this was handed to you, against your real 1000-r
 - Switch the frontend to use `/api/aggregate` instead of client-side aggregation once the dataset grows past what's comfortable to pull client-side in one request.
 - Add a SWOT/city field yourself if a richer version of the dataset becomes available.
 
-## Submission checklist
 
-**Important:** Blackcoffer's instructions say not to upload this to GitHub, Bitbucket, or any public repository — doing so can disqualify your application, since the assignment files are marked confidential. Use Google Drive only.
-
-1. Zip this project folder and upload it to Google Drive.
-2. Set sharing to "Anyone with the link can view" (not public/indexed — just link-accessible, which is what the form needs).
-3. Fill out the form: https://forms.gle/YBV6Xka5WsrPwYsB8
-4. Paste your Google Drive link in the form.
